@@ -1,0 +1,57 @@
+{
+  "verified_at": "2026-12-02T00:14:39.521325+00:00",
+  "scope": "Synthetic identities and non-deployment network; compilation and image checks only, no plug contacted",
+  "models": [
+    {
+      "model": "RC-031W",
+      "esphome_version": "2026.10.2",
+      "build_container": "ghcr.io/esphome/esphome@sha256:4a918585150e95e7675be84a347384ff308fde1bd32d0e4472666e1252cc0e8f",
+      "images": {
+        "bridge-user1.bin": {
+          "bytes": 328276,
+          "sha256": "84970c16f22b65864323e6774cee6833f57a6352cb3a5aa27adba1427969624c"
+        },
+        "bridge-user2.bin": {
+          "bytes": 328276,
+          "sha256": "9acce6f9232cc96e3574972992b5fc0c02fa1b2a2fc6d31967de6a03a960bdf3"
+        },
+        "esphome.bin": {
+          "bytes": 377744,
+          "sha256": "935582d8b72c402b7c59994e9d4b15f197b0103236ead5e7f5c29a8f8c6bd63e"
+        }
+      },
+      "size_limit": 503808,
+      "complete_package_built": true
+    },
+    {
+      "model": "SP-048W",
+      "esphome_version": "2026.10.2",
+      "build_container": "ghcr.io/esphome/esphome@sha256:4a918585150e95e7675be84a347384ff308fde1bd32d0e4472666e1252cc0e8f",
+      "images": {
+        "bridge-user1.bin": {
+          "bytes": 328292,
+          "sha256": "16ae8e76ced92756d3a58982e6e2c0eecb5b32caddda4422c2f840a360a4942f"
+        },
+        "bridge-user2.bin": {
+          "bytes": 328292,
+          "sha256": "1eac9651039d85b2f06232559e59d27cbcc51a910f7a8fdad0d65608d4e079df"
+        },
+        "esphome.bin": {
+          "bytes": 377744,
+          "sha256": "7bbfac729a755c8e5708109c6f2bbd2960f773eb3b7ba5c25921ed59c5801cff"
+        }
+      },
+      "size_limit": 503808,
+      "complete_package_built": true
+    }
+  ],
+  "source_sha256": {
+    "prepare.py": "90cc6966ef228e6b6d0e3e395681362b14f2aa697ae0617b7d8b1ec84d614954",
+    "bridge.h": "46d8f766e254441098a7342ce929239dc519febfc07a2ce46b09583dedd9664e",
+    "link_bridge.py": "08d2b8eb2ae8509afcbf98cd26980beb915a1fb954bf21be48333c62677454ff",
+    "device_discovery.h": "c4531c876cc78ff050822a340e546b5e639c0caf3a500027b53dada1c50e1882"
+  },
+  "local_date": "2026-12-01",
+  "timezone": "America/New_York",
+  "offline_tests_passed": 38
+}
